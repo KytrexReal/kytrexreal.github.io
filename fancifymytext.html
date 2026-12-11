@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fancify Shamcify</title>
+  <script src="fancifymytext.js" defer></script>
+</head>
+<body>
+  <h1>Fancify my Text</h1>
+  <fieldset>
+    <legend>Text</legend>
+    <textarea id="text" aria-label="Text to fancify" rows="4" cols="30"></textarea>
+  </fieldset>
+  <fieldset>
+    <legend>Fancify</legend>
+    <button type="button" onclick="makeBigger()">Bigger!</button>
+    <label><input type="radio" name="style" id="fancy" onchange="changeStyle()"> FancyShmancy</label>
+    <label><input type="radio" name="style" checked onchange="changeStyle()"> BoringBetty</label>
+    <button type="button" onclick="moo()">Moo</button>
+  </fieldset>
+</body>
+</html>
